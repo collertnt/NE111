@@ -1,0 +1,6 @@
+streamlit>=1.37
+streamlit-image-coordinates
+pillow>=10.1
+numpy
+pandas
+altair
